@@ -1,0 +1,8 @@
+# Erika Prime Pharmacy — public information and medicine price transparency site.
+# Static HTML. No admin area, no login, no private or business-only paths.
+User-agent: *
+Allow: /
+
+# Hosted on Cloudflare Pages / Vercel. Add the live Sitemap line after the
+# custom domain is connected, e.g.:
+# Sitemap: https://www.example.com/sitemap.xml

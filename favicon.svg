@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Erika Prime Pharmacy">
+  <rect width="64" height="64" rx="14" fill="#0F766E"/>
+  <path d="M27 13h10v14h14v10H37v14H27V37H13V27h14z" fill="#FFFFFF"/>
+  <circle cx="47.5" cy="47.5" r="9.5" fill="#16A34A" stroke="#FFFFFF" stroke-width="3"/>
+</svg>

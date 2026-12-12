@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Photograph not yet uploaded">
+  <rect width="480" height="480" fill="#EEF2F5"/>
+  <circle cx="240" cy="186" r="74" fill="#C6D2DA"/>
+  <path d="M240 282c-84 0-146 52-158 126h316c-12-74-74-126-158-126z" fill="#C6D2DA"/>
+  <rect x="0" y="416" width="480" height="64" fill="#0F766E" opacity="0.92"/>
+  <text x="240" y="455" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">Photograph pending upload</text>
+</svg>
